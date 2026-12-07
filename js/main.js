@@ -27,7 +27,7 @@ const BRANCHES = [
   {city:"Mutare", addr:"Herbert Chitepo Street, Mutare", tel:["+263 717 471 583"]},
   {city:"Masvingo", addr:"2nd Floor, Room 2, Masvingo", tel:["+263 717 471 600"]},
   {city:"Kwekwe", addr:"21 Nelson Mandela Way / 2nd, Kwekwe", tel:["+263 710 384 056"]},
-  {city:"Bindura", addr:"C12 2nd Floor, Simwami Complex, Opposite N Richards, Bindura", tel:["+263 711 471 587"]},
+  {city:"Bindura", addr:"C12 2nd Floor, Simwami Complex, Opposite N Richards, Bindura", tel:["+263 711 910 174"]},
   {city:"Zvishavane", addr:"Tees Complex, 1st Floor, Office 107, Zvishavane", tel:["+263 717 471 587"]},
   {city:"Gweru", addr:"Shop 20, Bahudur Centre (upstairs), Gweru", tel:["+263 711 910 174"]}
 ];
